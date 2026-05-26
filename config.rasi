@@ -1,0 +1,7 @@
+configuration {
+    show-icons: true;
+    font: "hack 16";
+    display-drun: "run";
+}
+
+@theme "ace-theme"
